@@ -19,52 +19,25 @@
 
 # User Experience
 ## Log Out 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+* As a logged in user, I want to log out via an easy-to-find logout button on the navigation bar.
    * While on any page of the site:
-      * I can log out of my account and stay on the page with limited functionality, so that I can easily log out to keep my information secure.
-## Live Chat
+      * I can click the profile icon from the navbar and have the logout button appear
+      * I get rerouted to the splash page to be able to log in again
+## Requests
 * As a user, I want to be able to read a message board.
    * When I'm on a given message board
       * It has all the past posts in that board
-      * Each post has the reactions to it loaded underneath the text
-      * Past messages are organized by date
-      * Each post has a time stamp
-      * I can't see messages past 5 days
-* As a user, I want to add/edit a comment in the board
-   * When I want to add a comment
-      * I can type in the text box and add emojis to the text content and click submit/enter
-   * When I want to edit a comment
-      * I can hover over my comment and have the option to edit
-      * Clicking edit, an edit form pops up where the preexisting content is loaded
-      * After submitting edit, the comment has a subtle edited tag
+
 
 ## Channels
 A channel is a version of a live chat
 * As a user, I want to create a channel
    * When I click the "Add Channel" button under all my channels in the side bar
       * I see a form where I can add a name and users to the channel
-* As a user, I want to join a channel
-   * When I click the plus button next to the sidebar channel label
-      * I see a list of channels I can join by clicking on the join button next to the name
-* As a user, I want to add users to an existing channel
-   * When I click on the + button next to the channel title
-      * I can add existing users to the channel from a list of users
-* As a user, I want to view all the users that are in the channel
-   * When I click on the people icon next to the channel title
-      * I open a modal with a list of all the users in the channel
 
-## DM (Direct Message)
-Has the same messaging features as live chat
-* As a user, I want to create a DM with another user(s)
-   * When I click on the plus button next to Direct Messages in the sidebar
-      * I can create a 1-1 or group message by adding users from a list
-      * The name of the message thread is the other user's name or collection of names
-* As a user, I can not add more users once the chat is created
 
-## Teams or Multi-person DMs
-Multi-person DMs follows DM's features for DMs with 2+ participants
 
 # Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
    * When I'm on either the `/signup` or `/login` pages:
-      * I can click on a Demo User button to log me in and allow me access as a normal user, so that I can test the site's features and functionality without needing to stop and enter credentials.
+      * I can click on a Demo User button to log me in and allow me access as a normal user (mentor or mentee), so that I can test the site's features and functionality without needing to stop and enter credentials.
