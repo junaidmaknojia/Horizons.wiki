@@ -33,6 +33,20 @@
       * I can click the request button in their profile
 * As a mentor, I want to handle a request
    * When I'm in my dashboard
+      * I want to see all pending requests
+      * I want to approve or reject requests
+
+## LinkedIn / Gmail Account
+* As a user
+   * When I'm creating an account
+      * I want to be able to link my LinkedIn account
+      * I want to be able to link my Gmail account
+   * When I'm logging into my account
+      * I want to click "log in with LinkedIn" to use those credentials
+      * I want to click "log in with Gmail" to use those credentials
+* As a mentor or mentee
+   * When I populate my profile
+      * I want my associated credentials to provide the profile pic, name, email, and password
 
 # Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
