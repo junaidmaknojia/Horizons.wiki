@@ -23,19 +23,11 @@
    * While on any page of the site:
       * I can click the profile icon from the navbar and have the logout button appear
       * I get rerouted to the splash page to be able to log in again
+
 ## Requests
 * As a user, I want to be able to read a message board.
    * When I'm on a given message board
       * It has all the past posts in that board
-
-
-## Channels
-A channel is a version of a live chat
-* As a user, I want to create a channel
-   * When I click the "Add Channel" button under all my channels in the side bar
-      * I see a form where I can add a name and users to the channel
-
-
 
 # Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
