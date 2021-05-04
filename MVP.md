@@ -16,9 +16,9 @@ Minimum Viable Product Feature List
 - Discussion of both challenges faced and the way I solved them
 - Code snippets to highlight the best code
 
-## 3. LinkedIn / Gmail OAuth Token
+## 3. LinkedIn / Gmail Account Connection
 - Users can use their LinkedIn or Gmail account to create an account
-- Users can use their data from LinkedIn/Gmail to populate the profile
+- Users can use their data from LinkedIn/Gmail to populate their profile
 
 ## 4. Browse Mentors
 - Mentee users can find mentors
