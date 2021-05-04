@@ -1,1 +1,1 @@
-DB Goes here
+![](https://github.com/junaidmaknojia/Horizons/blob/6ee4e7fa841f32c2dacf576bd966d91adec38c41/frontend/public/images/DB%20Schema.png)
