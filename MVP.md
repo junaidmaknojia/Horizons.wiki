@@ -20,8 +20,9 @@ Minimum Viable Product Feature List
 - Users can use their LinkedIn or Gmail account to create an account
 - Users can use their data from LinkedIn/Gmail to populate their profile
 
-## 4. Browse Mentors
-- Mentee users can find mentors
+## 4. Search Mentors
+- Mentee users can search for mentors
+   - Can use the search bar to find specific mentor
    - Can use industry to filter mentors
    - Can use tags to filter mentors
 
@@ -30,6 +31,7 @@ Minimum Viable Product Feature List
 - Mentees can see their sent requests' status in their dashboard
 - Mentors can accept or reject requests
 - Mentors can see their new requests in their dashboard
+- An accepted request unlocks the mentor's contact info to the mentee
 
 ## 6. _Bonus - Messages_
 - Mentees that have an accepted request can message the mentor
