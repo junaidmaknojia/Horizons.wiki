@@ -25,9 +25,14 @@
       * I get rerouted to the splash page to be able to log in again
 
 ## Requests
-* As a user, I want to be able to read a message board.
-   * When I'm on a given message board
-      * It has all the past posts in that board
+* As a mentee, I want to send a request
+   * When I'm searching for mentors
+      * The page filters mentors based on my filter criteria
+      * The mentor icon has a request button that sends a request
+   * When I visit a mentor's profile page
+      * I can click the request button in their profile
+* As a mentor, I want to handle a request
+   * When I'm in my dashboard
 
 # Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
