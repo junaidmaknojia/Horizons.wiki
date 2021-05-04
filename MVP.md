@@ -33,7 +33,18 @@ Minimum Viable Product Feature List
 - Mentors can see their new requests in their dashboard
 - An accepted request unlocks the mentor's contact info to the mentee
 
+## 6. Notifications
+- Requests
+   - Mentors can receive emails about new requests
+   - Mentees can receive emails when their requests are accepted
+   - Mentors and Mentees can toggle their notifications on/off in their profile settings
+
 ## 6. _Bonus - Messages_
 - Mentees that have an accepted request can message the mentor
    - Mentees will have a personal conversation per mentor on the app through WebSockets
    - Messages automatically delete after 4 days
+
+## 7. _Bonus - Events_
+- Mentees can create an event meeting with the mentor
+   - Mentees can choose from a list of availabilities of the mentor to schedule a meeting
+   - Creation of event automatically adds the event to the user's calendar on Gmail/email service
