@@ -31,10 +31,7 @@ Minimum Viable Product Feature List
 - Mentors can accept or reject requests
 - Mentors can see their new requests in their dashboard
 
-## 6. 
-
-
-_## 7. Bonus - Messages_
+_## 6. Bonus - Messages_
 - Mentees that have an accepted request can message the mentor
    - Mentees will have a personal conversation per mentor on the app through WebSockets
    - Messages automatically delete after 4 days
